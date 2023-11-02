@@ -6,11 +6,11 @@ There are two types of variables in Roblox Studio: local and global. Local varia
 
 Here's an Exmple:
 
--- Creating a local Variable called "myNumber". (myNumber = 10)
+_-- Creating a local Variable called "myNumber". (myNumber = 10)_
 
 `local myNumber = 10`
 
--- print myNumber (10)
+_-- print myNumber (10)_
 
 `print (myNumber)`
 
